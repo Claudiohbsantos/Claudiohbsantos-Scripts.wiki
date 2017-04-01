@@ -14,7 +14,7 @@ When a single item is selected, the script behaves as follows (in order of highe
 * If there is a time selection covering part of the item, applies **SWS Fade in/out/In and out** depending on what part the time selection covers
 * If there is no time selection or it doesn't overlap the item, **Fade in or out to mouse position**. Note that in this case the mouse doesn't have to be on top of the selected item.
 
-![1 Item Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_Single Item.gif)
+![1 Item Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_Single_Item.gif)
 
 **Two Items Selected**
 When two items are selected, the script behaves as follows (in order of highest priority to lowest):
@@ -24,13 +24,13 @@ When two items are selected, the script behaves as follows (in order of highest 
 *  If time selection doesn't overlap both items and mouse is on top of items, **Fadein / fadeout** 
 
 *Mouse On Top*
-![2 Items With Mouse](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_2 items No mouse.gif)
+![2 Items With Mouse](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_2_items_No_mouse.gif)
 
 *No Mouse On Top*
-![2 Items without Mouse](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_2 items mouse on top difference.gif)
+![2 Items without Mouse](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_2_items_mouse_on_top_difference.gif)
 
 *Comparing difference between mouse on top and not on top*
-![2 Items Comparison](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_2 items mouse on top difference.gif)
+![2 Items Comparison](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_2_items_mouse_on_top_difference.gif)
 **Three Items Selected**
 When three Items are selected, the script behaves as follows (in order of highest priority to lowest)
 * If time selection is as big or bigger than center item, and is contained by outer items, **Extend center item to fill time selection and fade overlaps**
@@ -39,7 +39,7 @@ When three Items are selected, the script behaves as follows (in order of highes
 * If all else is false, **fade overlaps between items**
 
 
-![3 Items Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_3 items.gif)
+![3 Items Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_3_items.gif)
 
 **Four or More Items Selected**
 When there are four or more items selected, the script behaves as follows (in order of highest priority to lowest)
@@ -48,4 +48,4 @@ When there are four or more items selected, the script behaves as follows (in or
 * If all else is false, **fade overlaps between items**
 
 ![4+ Items Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_Layers.gif)
-![4+ Items Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_Multiple Items.gif)
+![4+ Items Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/CS_SmartFade_Multiple_Items.gif)
