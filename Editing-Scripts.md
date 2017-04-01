@@ -5,4 +5,4 @@
 
 ### CS_Smart Fade
 
-![CS_SmartFade_noitems.gif](Licecaps/CS_SmartFade_noitems.gif)
+![](Licecaps/CS_SmartFade_noitems.gif)
