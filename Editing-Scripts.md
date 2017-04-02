@@ -5,6 +5,8 @@
 
 ### CS_Smart Fade
 
+This Smart Fade is aimed at fast editing and croosfading which is useful in situations such as dialogue editing. It works slightly different depending on your mouse position, time selection and tem selection, but in general it folows the `time selection > mouse position` hierarchy, meaning that if it doesn't have a time selection it will use the mouse position to apply the fade. This script doesn't use the edit cursor position so no need to click on a position just to set the fade. 
+
 **No Items Selected**
 When there are no items selected, the fade is applied to the Item under the Mouse, at the mouse position. If the Mouse is closer to the end of the item, a **Fade Out** is applied. If the Mouse is closer to the beginning of the item, a **Fade In** is applied. 
 ![No Items Selected](https://github.com/Claudiohbsantos/Claudiohbsantos-Scripts/blob/master/Licecaps/CS_SmartFade_noitems.gif)
