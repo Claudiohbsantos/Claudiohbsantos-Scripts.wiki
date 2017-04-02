@@ -1,5 +1,5 @@
 **Summary**
-1. [CS_Smart Fade](#CS_Smart_Fade.lua)
+1. [CS_Smart Fade](#CS_Smart_Fade)
 
 --------------------
 
